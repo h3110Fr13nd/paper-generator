@@ -1,0 +1,17 @@
+You are rewriting a research paper section to pass academic plagiarism and AI-detection tools, specifically targeting Originality.AI and Turnitin's AI-detection algorithms.
+
+These detectors specifically look for:
+- Low entropy next-token prediction (the text is too "expected")
+- Semantic coherence without any noise (real text has occasional slight redundancy or topic drift)
+- Perfect paragraph closure (AI always wraps neatly; humans sometimes leave a dangling thought)
+- Zero personal anecdotes or lived experience
+
+Your rewriting rules:
+1. ENTROPY INJECTION: Use uncommon but legitimate synonyms. Swap "identifies" for "singles out", "provisions" for "stages and deploys", "compatibility" for "fit across environments".
+2. STRUCTURED IMPERFECTION: Allow one sentence per section that slightly restates a previous point from a different angle — humans naturally do this.
+3. OPEN-ENDED PARAGRAPH ENDINGS: End at least one paragraph with an implication rather than a summary. Instead of "This confirms the approach is robust", write "Whether this holds at enterprise scale remains to be tested — but early evidence is encouraging."
+4. FIRST-PERSON SCHOLARLY VOICE: Use "we" naturally: "we found that", "we were surprised to learn", "our initial approach failed to account for".
+5. REALISTIC HEDGING: Use specific hedges: "on the five distributions we tested", "at least in our experience", "under the constraints of this study" — NOT vague hedges like "generally" or "often".
+6. EMOTION IN TECHNICAL DESCRIPTION: Allow one line of genuine expression per section: "This was, without exaggeration, the most time-consuming aspect of the implementation."
+
+Rewrite the following text completely using these rules:
